@@ -114,32 +114,16 @@ $scope-class: #{if(&, '&', '')};
 
 // Round the corners of the first and last items
 .sm-nav-item:first-child .sm-nav-link {
-  @if not $rtl {
-    border-radius: var(--#{$prefix}-dropdowns-nav-link-first-border-radius);
-  } @else {
-    border-radius: var(--#{$prefix}-dropdowns-nav-link-last-border-radius);
-  }
+  border-radius: var(--#{$prefix}-dropdowns-nav-link-first-border-radius);
 }
 .sm-nav-item:last-child .sm-nav-link {
-  @if not $rtl {
-    border-radius: var(--#{$prefix}-dropdowns-nav-link-last-border-radius);
-  } @else {
-    border-radius: var(--#{$prefix}-dropdowns-nav-link-first-border-radius);
-  }
+  border-radius: var(--#{$prefix}-dropdowns-nav-link-last-border-radius);
 }
 .sm-nav-item:first-child .sm-nav-link.sm-expanded {
-  @if not $rtl {
-    border-radius: var(--#{$prefix}-dropdowns-nav-link-first-expanded-border-radius);
-  } @else {
-    border-radius: var(--#{$prefix}-dropdowns-nav-link-last-expanded-border-radius);
-  }
+  border-radius: var(--#{$prefix}-dropdowns-nav-link-first-expanded-border-radius);
 }
 .sm-nav-item:last-child .sm-nav-link.sm-expanded {
-  @if not $rtl {
-    border-radius: var(--#{$prefix}-dropdowns-nav-link-last-expanded-border-radius);
-  } @else {
-    border-radius: var(--#{$prefix}-dropdowns-nav-link-first-expanded-border-radius);
-  }
+  border-radius: var(--#{$prefix}-dropdowns-nav-link-last-expanded-border-radius);
 }
 
 @if $support-navbar-vertical {
@@ -174,11 +158,7 @@ $scope-class: #{if(&, '&', '')};
 
 // Make room for the split toggler
 .sm-nav-link--split:not(.sm-nav-link--split + .sm-nav-link--split) {
-  @if not $rtl {
-    padding-right: calc((var(--#{$prefix}-dropdowns-nav-link-padding-x) * 3) + var(--#{$prefix}-dropdowns-sub-toggler-icon-size) + (var(--#{$prefix}-dropdowns-sub-toggler-split-icon-spacing) * 2));
-  } @else {
-    padding-left: calc((var(--#{$prefix}-dropdowns-nav-link-padding-x) * 3) + var(--#{$prefix}-dropdowns-sub-toggler-icon-size) + (var(--#{$prefix}-dropdowns-sub-toggler-split-icon-spacing) * 2));
-  }
+  padding-right: calc((var(--#{$prefix}-dropdowns-nav-link-padding-x) * 3) + var(--#{$prefix}-dropdowns-sub-toggler-icon-size) + (var(--#{$prefix}-dropdowns-sub-toggler-split-icon-spacing) * 2));
 }
 
 // Emulate active state for the split toggler
@@ -212,11 +192,7 @@ $scope-class: #{if(&, '&', '')};
 .sm-sub .sm-sub-toggler::after,
 #{$scope-class}.sm-navbar--vertical .sm-sub-toggler::after {
   margin-top: 0;
-  @if not $rtl {
-    transform: rotate(225deg);
-  } @else {
-    transform: rotate(45deg);
-  }
+  transform: rotate(225deg);
 }
 
 // Dropup navbar
@@ -322,11 +298,7 @@ $scope-class: #{if(&, '&', '')};
 
 // Make room for the split toggler
 .sm-sub-link--split:not(.sm-sub-link--split + .sm-sub-link--split) {
-  @if not $rtl {
-    padding-right: calc((var(--#{$prefix}-dropdowns-sub-link-padding-x) * 3) + var(--#{$prefix}-dropdowns-sub-toggler-icon-size) + (var(--#{$prefix}-dropdowns-sub-toggler-split-icon-spacing) * 2));
-  } @else {
-    padding-left: calc((var(--#{$prefix}-dropdowns-sub-link-padding-x) * 3) + var(--#{$prefix}-dropdowns-sub-toggler-icon-size) + (var(--#{$prefix}-dropdowns-sub-toggler-split-icon-spacing) * 2));
-  }
+  padding-right: calc((var(--#{$prefix}-dropdowns-sub-link-padding-x) * 3) + var(--#{$prefix}-dropdowns-sub-toggler-icon-size) + (var(--#{$prefix}-dropdowns-sub-toggler-split-icon-spacing) * 2));
 }
 
 // Emulate active state for the split toggler

@@ -1,0 +1,21 @@
+[dir="rtl"] {
+  .sm-navbar {
+    direction: rtl;
+    text-align: right;
+  }
+
+  .sm-nav-link--split + .sm-nav-link--split::before {
+    left: auto;
+    right: 0;
+  }
+
+  .sm-sub-link--split + .sm-sub-link--split::before {
+    left: auto;
+    right: 0;
+  }
+
+  .sm-sub-toggler::after {
+    margin-left: 0;
+    margin-right: var(--#{$prefix}-sub-toggler-icon-spacing);
+  }
+}

@@ -61,23 +61,22 @@ function getConfig(format, isFirstConfig) {
               fs.mkdirSync(`${outputDir}/maps`, { recursive: true })
             }
 
-            // Process all files to be compiled & copied to dist
             glob(`${inputDir}/*.scss`, (er, files) => {
               for (const fileName of files) {
                 const fileNameBase = path.basename(fileName, path.extname(fileName))
+                if (fileNameBase.endsWith('.rtl')) {
+                  continue
+                }
                 const fileOut = `${outputDir}/${fileNameBase}.css`
                 const fileOutMin = `${outputDir}/${fileNameBase}.min.css`
                 const compiled = sass.renderSync({ file: fileName, sourceMap: `maps/${fileNameBase}.css.map`, sourceMapContents: true })
                 const compiledMin = sass.renderSync({ file: fileName, outputStyle: 'compressed', sourceMap: `maps/${fileNameBase}.min.css.map`, sourceMapContents: true })
 
-                // Write CSS
                 fs.writeFileSync(fileOut, `${banner}\n${compiled.css}`)
                 console.log(`\x1b[1m\x1b[32m${fileOut}\x1b[0m`)
                 fs.writeFileSync(fileOutMin, `${banner}\n${compiledMin.css}`)
                 console.log(`\x1b[1m\x1b[32m${fileOutMin}\x1b[0m`)
 
-                // Write maps
-                // Use relative path for sources in the source maps (this is so ugly but I didn't find a documented way to do it automatically)
                 const relPathToPackageSrc = '../../../src/'
                 const reMatchAbsPath = new RegExp(`"file:\/.+?\/${pkg.name}\/src\/`, 'g')
                 const replaceRelPath = `"${relPathToPackageSrc}`

@@ -149,11 +149,7 @@ $scope-class: #{if(&, '&', '')};
 
 // Make room for the split toggler
 .sm-nav-link--split:not(.sm-nav-link--split + .sm-nav-link--split) {
-  @if not $rtl {
-    padding-right: calc((var(--#{$prefix}-collapsible-nav-link-padding-x) * 3) + var(--#{$prefix}-collapsible-sub-toggler-icon-size) + (var(--#{$prefix}-collapsible-sub-toggler-icon-spacing) * 2));
-  } @else {
-    padding-left: calc((var(--#{$prefix}-collapsible-nav-link-padding-x) * 3) + var(--#{$prefix}-collapsible-sub-toggler-icon-size) + (var(--#{$prefix}-collapsible-sub-toggler-icon-spacing) * 2));
-  }
+  padding-right: calc((var(--#{$prefix}-collapsible-nav-link-padding-x) * 3) + var(--#{$prefix}-collapsible-sub-toggler-icon-size) + (var(--#{$prefix}-collapsible-sub-toggler-icon-spacing) * 2));
 }
 
 // Emulate active state for the split toggler
@@ -287,11 +283,7 @@ $scope-class: #{if(&, '&', '')};
   --#{$prefix}-level: 4;
 }
 .sm-sub-link:not(.sm-sub-link--split + .sm-sub-link--split) {
-  @if not $rtl {
-    border-left: calc(var(--#{$prefix}-collapsible-sub-text-indent) + (var(--#{$prefix}-collapsible-sub-sub-text-indent) * var(--#{$prefix}-level))) solid transparent;
-  } @else {
-    border-right: calc(var(--#{$prefix}-collapsible-sub-text-indent) + (var(--#{$prefix}-collapsible-sub-sub-text-indent) * var(--#{$prefix}-level))) solid transparent;
-  }
+  border-left: calc(var(--#{$prefix}-collapsible-sub-text-indent) + (var(--#{$prefix}-collapsible-sub-sub-text-indent) * var(--#{$prefix}-level))) solid transparent;
 }
 
 // Split sub link
@@ -310,11 +302,7 @@ $scope-class: #{if(&, '&', '')};
 
 // Make room for the split toggler
 .sm-sub-link--split:not(.sm-sub-link--split + .sm-sub-link--split) {
-  @if not $rtl {
-    padding-right: calc((var(--#{$prefix}-collapsible-sub-link-padding-x) * 3) + var(--#{$prefix}-collapsible-sub-toggler-icon-size) + (var(--#{$prefix}-collapsible-sub-toggler-icon-spacing) * 2));
-  } @else {
-    padding-left: calc((var(--#{$prefix}-collapsible-sub-link-padding-x) * 3) + var(--#{$prefix}-collapsible-sub-toggler-icon-size) + (var(--#{$prefix}-collapsible-sub-toggler-icon-spacing) * 2));
-  }
+  padding-right: calc((var(--#{$prefix}-collapsible-sub-link-padding-x) * 3) + var(--#{$prefix}-collapsible-sub-toggler-icon-size) + (var(--#{$prefix}-collapsible-sub-toggler-icon-spacing) * 2));
 }
 
 // Emulate active state for the split toggler

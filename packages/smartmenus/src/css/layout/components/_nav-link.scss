@@ -47,12 +47,7 @@
 .sm-nav-link--split + .sm-nav-link--split::before {
   content: '';
   position: absolute;
-  @if not $rtl {
-    left: 0;
-  } @else {
-    right: 0;
-  }
-
+  left: 0;
   top: 0;
   bottom: 0;
   margin: 6px 0;

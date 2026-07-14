@@ -34,3 +34,28 @@
     @import 'theme/dropdowns';
   }
 }
+
+
+// RTL overrides
+@import 'layout/rtl';
+
+@media (max-width: $vp-small-max) {
+  [dir="rtl"] {
+    .sm-navbar:not(.sm-navbar--dropdowns-only) {
+      @import 'theme/rtl-collapsible';
+    }
+    .sm-navbar--dropdowns-only {
+      @import 'theme/rtl-dropdowns';
+    }
+  }
+}
+@media (min-width: $vp-large-min) {
+  [dir="rtl"] {
+    .sm-navbar--collapsible-only {
+      @import 'theme/rtl-collapsible';
+    }
+    .sm-navbar:not(.sm-navbar--collapsible-only) {
+      @import 'theme/rtl-dropdowns';
+    }
+  }
+}

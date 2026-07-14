@@ -12,3 +12,11 @@
 // dropdowns
 @import 'variables/theme-dropdowns';
 @import 'theme/dropdowns';
+
+
+// RTL overrides
+@import 'layout/rtl';
+
+[dir="rtl"] {
+  @import 'theme/rtl-dropdowns';
+}

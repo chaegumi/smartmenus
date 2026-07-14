@@ -12,3 +12,11 @@
 // collapsible
 @import 'variables/theme-collapsible';
 @import 'theme/collapsible';
+
+
+// RTL overrides
+@import 'layout/rtl';
+
+[dir="rtl"] {
+  @import 'theme/rtl-collapsible';
+}

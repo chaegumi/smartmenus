@@ -7,12 +7,7 @@
 
   content: '+';
   display: inline-block;
-  @if not $rtl {
-    margin-left: var(--#{$prefix}-sub-toggler-icon-spacing);
-  } @else {
-    margin-right: var(--#{$prefix}-sub-toggler-icon-spacing);
-  }
-
+  margin-left: var(--#{$prefix}-sub-toggler-icon-spacing);
   width: var(--#{$prefix}-sub-toggler-icon-size);
   height: var(--#{$prefix}-sub-toggler-icon-size);
   line-height: var(--#{$prefix}-sub-toggler-icon-size);
